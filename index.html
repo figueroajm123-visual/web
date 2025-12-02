@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Restaurante Italiano</title>
+    <script src="https://kit.fontawesome.com/283335a286.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arima+Madurai:wght@700&family=Mulish:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header class="encabezado">
+        <div class="contenedor-navegacion">
+            <div class="contenido-navegacion contenedor">
+                <div class="logo">
+                    <h2>Restaurante <span class="verde">Bi</span><span>an</span><span class="rojo">chi</span></h2>
+                </div>
+                <!-- BARRA DE BÚSQUEDA - SOLO UNA -->
+        <div class="barra-busqueda">
+            <input type="text" id="buscar" placeholder="Buscar..." />
+            <i class="fas fa-search"></i>
+          </div>
+                <nav class="navegacion ocultar">
+                    <a href="#">Inicio</a>
+                    <a href="#">Sobre Nosotros</a>
+                    <a href="#">Menú</a>
+                    <a href="#">Chef</a>
+                    <a href="#">Contacto</a>
+                </nav>
+                <div class="hamburguesa">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div class="contenido-header">
+            <div class="contenedor-encabezado">
+                <div class="texto-encabezado">
+                    <h2>Accoglienza!</h2>
+                    <a href="#" class="btn bordes">Il nostro menú</a>
+                </div>
+                <video autoplay loop muted>
+                    <source src="/pagina principal/bg_video.mp4">
+                </video>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenedor-nosotros contenedor">
+        <div class="texto-nosotros">
+            <p class="bienvenida">Bienvenido a!</p>
+            <h1>Restaurante Bianchi </h1>
+            <p>En Restaurante Bianchi, cada plato cuenta una historia. Inspirados en las recetas y en la pasión de una
+                familia que ama la buena mesa, te invitamos a disfrutar de una experiencia culinaria que combina
+                autenticidad, elegancia y calidez italiana. Desde nuestras pastas artesanales hasta el vino seleccionado
+                con esmero, todo está preparado para que vivas la verdadera esencia de Italia en cada bocado. Relájate,
+                comparte y déjate llevar por los aromas, colores y sabores de una tierra donde la comida es una forma de
+                arte
+            </p>
+            <a href="#" class="btn btn-rojo">Contactar</a>
+        </div>
+        <div class="imagenes-nosotros">
+            <div class="imagen1">
+                <img src="/pagina principal/img/0c6b691c6a1f6ed22897477dff6c538b.jpg">
+            </div>
+            <div class="imagenes2">
+                <img src="/pagina principal/img/559c5e58b6ab19ae9171703349d416aa.jpg">
+                <img src="/pagina principal/img/a815310ffdf60de2ae1a8f4c691dd18c.jpg">
+            </div>
+        </div>
+    </div>
+
+    <section class="menu contenedor">
+        <h2 class="texto-platillos">Platillos populares</h2>
+        <div class="botones-platillos">
+            <button class="todos btn btn-verde">Todos</button>
+            <button class="ensaladas btn btn-verde">Ensaladas</button>
+            <button class="pasta btn btn-verde">Pasta</button>
+            <button class="pizza btn btn-verde">Pizza</button>
+            <button class="postres btn btn-verde">Postres</button>
+        </div>
+        <div class="platillos">
+            <<!-- 🥗 ENSALADAS -->
+<div class="platillo" data-platillo="ensalada">
+    <img src="/pagina principal/img/a815310ffdf60de2ae1a8f4c691dd18c.jpg" alt="Rollitos de Calabacín" />
+    <h2>Rollitos de Calabacín</h2>
+    <p>Láminas de calabacín con jamón cocido y queso fundido, gratinadas con Parmesano.</p>
+    <div class="precio">
+      <p>S/22</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="ensalada">
+    <img src="/pagina principal/img/0a928a23c6c3fb861e9c4ec54ae78b7d.jpg" alt="Bruschettas Gourmet" />
+    <h2>Bruschettas Gourmet</h2>
+    <p>Pan artesanal con queso Ricotta, tomates cherry y albahaca fresca.</p>
+    <div class="precio">
+      <p>S/20</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="ensalada">
+    <img src="/pagina principal/img/d1fd52a71f596e9bb5e251939214470d.jpg" alt="Ensalada de Calabaza Asada" />
+    <h2>Ensalada de Calabaza Asada</h2>
+    <p>Calabaza asada con hojas verdes, queso Feta, nueces y vinagreta de miel.</p>
+    <div class="precio">
+      <p>S/25</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <!-- 🍝 PASTAS -->
+  <div class="platillo" data-platillo="pasta">
+    <img src="/pagina principal/img/8ee8912d75e936fc1f3cd184e7745233.jpg" alt="Fettuccine en Salsa Pesto Genovés" />
+    <h2>Fettuccine en Salsa Pesto Genovés</h2>
+    <p>Pasta al dente con pesto casero, piñones tostados y queso Parmesano.</p>
+    <div class="precio">
+      <p>S/32</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="pasta">
+    <img src="/pagina principal/img/935f156776bf78ce8c5c1b892ca374f8.jpg" alt="Linguine con Mariscos" />
+    <h2>Linguine con Mariscos</h2>
+    <p>Pasta con langostinos, mejillones, tomate cherry y vino blanco.</p>
+    <div class="precio">
+      <p>S/45</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="pasta">
+    <img src="/pagina principal/img/00c8a9ed39118068621788d25481d98f.jpg" alt="Lasaña Clásica de Carne" />
+    <h2>Lasaña Clásica de Carne</h2>
+    <p>Pasta fresca, salsa boloñesa y bechamel con queso gratinado.</p>
+    <div class="precio">
+      <p>S/20</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <!-- 🍕 PIZZAS -->
+  <div class="platillo" data-platillo="pizza">
+    <img src="/pagina principal/img/b6940e530fa87fdf8f4e9cdf5ccafc36.jpg" alt="Pizza Gourmet con Tomate Cherry y Pesto" />
+    <h2>Pizza Gourmet con Tomate Cherry y Pesto</h2>
+    <p>Masa artesanal con mozzarella, pesto y tomates cherry.</p>
+    <div class="precio">
+      <p>S/32</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="pizza">
+    <img src="/pagina principal/img/3b7b7236340165c4665780cdd2410669.jpg" alt="Pizza de Carne Asada o Saltada" />
+    <h2>Pizza de Carne Asada o Saltada</h2>
+    <p>Pizza artesanal con carne de res, cebolla y toque de cilantro.</p>
+    <div class="precio">
+      <p>S/50</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="pizza">
+    <img src="/pagina principal/img/11a793136fb3d63e6c5d162d1766adff.jpg" alt="Pizza de Langostinos y Pesto" />
+    <h2>Pizza de Langostinos y Pesto</h2>
+    <p>Masa artesanal con pesto genovés y langostinos grillados.</p>
+    <div class="precio">
+      <p>S/38</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <!-- 🍰 POSTRES -->
+  <div class="platillo" data-platillo="postre">
+    <img src="/pagina principal/img/b6940e530fa87fdf8f4e9cdf5ccafc36.jpg" alt="Mini Rollos de Chocolate y Cereza" />
+    <h2>Mini Rollos de Chocolate y Cereza</h2>
+    <p>Bizcocho suave con crema dulce, glaseado de chocolate y cereza.</p>
+    <div class="precio">
+      <p>S/14</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="postre">
+    <img src="/pagina principal/img/f4cee5e7149731cc9dd440115a194fbf.jpg" alt="Parfait de Doble Chocolate y Frambuesas" />
+    <h2>Parfait de Doble Chocolate y Frambuesas</h2>
+    <p>Brownie, mousse de chocolate y frambuesas frescas.</p>
+    <div class="precio">
+      <p>S/19</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+  <div class="platillo" data-platillo="postre">
+    <img src="/pagina principal/img/c90319d0a6ba16245bc0676e0a3d17be.jpg" alt="Tostadas de Arroz con Frutas y Toppings" />
+    <h2>Tostadas de Arroz con Frutas y Toppings</h2>
+    <p>Tostadas crujientes con crema, frutas frescas y toppings a elección.</p>
+    <div class="precio">
+      <p>S/12</p>
+      <button><i class="fas fa-shopping-basket"></i></button>
+    </div>
+  </div>
+  
+        </div>
+        </div>
+    </section>
+    <div class="separador">
+        <div class="contenido-separador contenedor">
+            <h2>Comida italiana para empezar el día</h2>
+            <p>Empieza tu día comiendo deliciosa comida italiana</p>
+            <a href="#" class="btn btn-verde">Ordenar ahora</a>
+        </div>
+    </div>
+
+    <section class="chef contenedor">
+        <h2>Chef ejecutivo</h2>
+        <div class="contenido-chef">
+            <div class="texto-chef">
+                <h3>La exelencia está en la diversidad y el modo de progresar
+                    es conocer y comparar las diversidades de productos, culturas y
+                    técnicas
+                </h3>
+                <p>Nacido en la pintoresca región de Toscana, Alessandro Bianchi creció rodeado de viñedos, olivares y
+                    el inconfundible aroma del pan recién horneado. Desde joven descubrió su pasión por la cocina
+                    observando a su nonna preparar platos sencillos, pero llenos de alma. Formado en la Accademia
+                    Italiana di Cucina di Firenze, trabajó en reconocidos restaurantes de Roma y Milán antes de llevar
+                    su arte culinario más allá de Italia. Su estilo se distingue por combinar la tradición familiar con
+                    técnicas modernas, respetando siempre el sabor auténtico de los ingredientes. Hoy, como alma de
+                    Ristorante Bianchi, el chef Alessandro transforma cada receta en una experiencia que celebra la
+                    historia, la familia y el placer de compartir una buena mesa.</p>
+            </div>
+            <div class="imagen-chef">
+                <img src="/pagina principal/img/bb09982dc0bd15911c6f97838fe71065.jpg">
+                 </div>
+        </div>
+    </section>
+
+    <div class="formulario-contacto contenedor">
+
+        <div class="informacion-contacto">
+            <h3>Contactanos</h3>
+            <p><i class="fas fa-map-marker-alt"></i>Los Olivos</p>
+            <p><i class="fas fa-envelope"></i> RestauranteBianchi@gmail.com</p>
+            <p><i class="fas fa-phone-alt"></i>+51 123 456 789</p>
+            <div class="redes-sociales">
+                <i class="fab fa-facebook-square"></i>
+                <i class="fab fa-twitter-square"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+
+        <form class="formulario">
+            <div class="input-formulario">
+                <label for="nombre">Nombre</label>
+                <input type="text" placeholder="Juan" id="nombre">
+            </div>
+            <div class="input-formulario">
+                <label for="apellidos">Apellido</label>
+                <input type="text" placeholder="Perez" id="apellidos">
+            </div>
+            <div class="input-formulario">
+                <label for="correo">Correo</label>
+                <input type="email" placeholder="ejemplo@gmail.com" id="correo">
+            </div>
+            <div class="input-formulario">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" placeholder="+51 943 779 941" id="telefono">
+            </div>
+            <div class="input-formulario">
+                <label for="mensaje">Mensaje</label>
+                <textarea></textarea>
+            </div>
+            <div class="btn-formulario">
+                <input type="submit" class="btn btn-verde" value="Enviar">
+            </div>
+
+            </form>
+    </div>
+    <div class="pie-pagina ">
+        <div class="contenedor-piepagina contenedor">
+            <div class="info">
+                <h3>Dirección</h3>
+                <p>Los Olivos</p>
+            </div>
+            <div class="info">
+                <h3>Días especiales</h3>
+                <p>Sabados y Jueves 11am - 11pm</p>
+                <p>+51 956 726 485</p>
+            </div>
+            <div class="info">
+                <h3>Horarios</h3>
+                <p>Lunes - Domingo 9am - 11pm</p>
+                <div class="redes-sociales redes-pie">
+                    <i class="fab fa-facebook-square"></i>
+                    <i class="fab fa-twitter-square"></i>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="info">
+                <h3>Noticias</h3>
+                <p>suscribete para recibir más noticias</p>
+                <input type="email" placeholder="Tu correo">
+                <input type="submit" class="btn btn-verde" value="Suscribirse">
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>Todos los derechos reservados &copy; 2023 RestauranteBianchi</p>
+    </footer>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
